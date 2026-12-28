@@ -1,0 +1,325 @@
+{
+  "festivals": [
+    {
+      "name": "청계천 빛초롱축제",
+      "with": [
+        "혼자",
+        "연인",
+        "가족"
+      ],
+      "indoor": "",
+      "theme": "빛 구경",
+      "key": [
+        "빛초롱",
+        "청계천",
+        "등불"
+      ],
+      "region": "서울",
+      "place": "청계천",
+      "station": "광화문역(5호선)",
+      "how": "광화문역에서 걸어서. 마켓이 먼저 닫으니 마켓부터 보기",
+      "start": "2026-12-11",
+      "end": "2027-01-31",
+      "fee": "무료",
+      "last_bus": "확인 필요",
+      "source": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=bcd79254-697d-47f5-a408-e022f0e9f7fd",
+      "checked": "2026-12-24",
+      "hours": "매일 18:00~23:00",
+      "basis": "관광공사·서울관광 공식 (문의 02-3788-8168)"
+    },
+    {
+      "name": "광화문 마켓",
+      "with": [
+        "연인"
+      ],
+      "indoor": "",
+      "theme": "크리스마스",
+      "key": [
+        "마켓"
+      ],
+      "region": "서울",
+      "place": "광화문광장",
+      "station": "광화문역(5호선)",
+      "how": "빛초롱축제에서 조금 걸으면 됨",
+      "start": "2026-12-11",
+      "end": "2027-01-10",
+      "fee": "입장 무료(먹거리·상품은 따로)",
+      "last_bus": "확인 필요",
+      "source": "https://mediahub.seoul.go.kr/archives/2020337",
+      "checked": "2026-12-24",
+      "hours": "일~목 17:30~22:00, 금·토 17:30~22:30",
+      "basis": "서울시 공식 (12/31 시간은 확인 필요)"
+    },
+    {
+      "name": "부산 온천천 빛축제",
+      "with": [
+        "혼자",
+        "연인"
+      ],
+      "indoor": "",
+      "theme": "빛 구경",
+      "key": [
+        "온천천",
+        "부산"
+      ],
+      "region": "부산",
+      "place": "온천천",
+      "station": "동래역 4번 출구",
+      "how": "동래역 4번 출구에서 온천천을 따라 약 1.1km",
+      "start": "2026-12-18",
+      "end": "2027-02-10",
+      "fee": "무료",
+      "hours": "17:00~23:00",
+      "last_bus": "확인 필요",
+      "source": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000403007000000",
+      "checked": "2026-12-24",
+      "basis": "동래구청·관광공사 공식 (문의 051-550-6642)"
+    },
+    {
+      "name": "평창 송어축제",
+      "with": [
+        "가족"
+      ],
+      "indoor": "실내낚시 있음",
+      "theme": "얼음낚시",
+      "key": [
+        "평창",
+        "송어"
+      ],
+      "region": "강원",
+      "place": "평창 송어축제장",
+      "station": "진부역(KTX)",
+      "how": "KTX로 진부역까지 약 1시간 40분, 내려서 택시 잠깐",
+      "start": "2027-01-08",
+      "end": "2027-02-09",
+      "fee": "얼음낚시 25,000원, 실내낚시 20,000원",
+      "last_bus": "확인 필요",
+      "source": "https://festival700.or.kr/",
+      "checked": "2026-12-24",
+      "hours": "09:00~17:00(매표 16:00까지, 날씨 따라 바뀜, 마지막 날은 14시까지)",
+      "basis": "축제 공식 사이트+관광공사 (문의 033-336-4000)"
+    },
+    {
+      "name": "화천 산천어축제",
+      "with": [
+        "가족"
+      ],
+      "indoor": "",
+      "theme": "얼음낚시",
+      "key": [
+        "화천",
+        "산천어"
+      ],
+      "region": "강원",
+      "place": "화천 산천어축제장",
+      "station": "동서울터미널(버스)",
+      "how": "동서울터미널에서 버스로 약 3시간. 가기 전날 얼음 상태 확인",
+      "start": "2027-01-09",
+      "end": "2027-01-31",
+      "fee": "얼음낚시 일반 25,000원, 우대자 20,000원(외국 여권 가진 외국인 포함, 증명 필요). 둘 다 15,000원 상품권 제공",
+      "last_bus": "확인 필요",
+      "source": "https://www.narafestival.com/01_icenara/?wr_id=89&lang=ko",
+      "checked": "2026-12-24",
+      "hours": "확인 필요",
+      "basis": "요금: 축제 공식(안티 검수+재대조) / 날짜: 관광공사"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "감촌",
+      "near": [
+        "청계천",
+        "광화문광장"
+      ],
+      "food": "순두부",
+      "hours": "09:30~22:00",
+      "closed": "일요일·명절",
+      "phone": "02-733-7035",
+      "walk_min": "미정",
+      "visited": true,
+      "memory": "따뜻하고 진한 국물, 옛날의 구수한 맛",
+      "need_check": "영업 여부와 위치를 지도나 전화로 확인 필요",
+      "source": "https://korean.visitseoul.net/restaurants/%EA%B0%90%EC%B4%8C-KR_/6808",
+      "checked": "2026-12-24"
+    }
+  ],
+  "places": [
+    {
+      "name": "경복궁",
+      "kind": "궁",
+      "key": [
+        "경복궁"
+      ],
+      "region": "서울",
+      "station": "경복궁역(3호선)",
+      "hours": "11~2월 09:00~17:00(입장 마감 16:00)",
+      "closed": "화요일(공휴일이면 다음 평일)",
+      "closed_weekday": 1,
+      "fee": "3,000원, 한복 입으면 무료",
+      "indoor": false,
+      "source": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do , https://royal.khs.go.kr/ROYAL/contents/R703000000.do",
+      "basis": "국가유산청 궁능유적본부 공식 (문의 02-3700-3900)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "창덕궁",
+      "kind": "궁",
+      "key": [
+        "창덕궁"
+      ],
+      "region": "서울",
+      "station": "안국역(3호선)",
+      "hours": "11~1월 09:00~17:30(입장 마감 16:30)",
+      "closed": "월요일(공휴일이면 다음 평일)",
+      "closed_weekday": 0,
+      "fee": "3,000원, 후원은 5,000원 더, 한복 무료(후원 제외 여부는 확인 필요)",
+      "indoor": false,
+      "source": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do , https://royal.khs.go.kr/ROYAL/contents/R703000000.do",
+      "basis": "국가유산청 궁능유적본부 공식 (문의 02-3668-2300)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "덕수궁",
+      "kind": "궁",
+      "key": [
+        "덕수궁"
+      ],
+      "region": "서울",
+      "station": "시청역(1·2호선)",
+      "hours": "09:00~21:00(입장 마감 20:00)",
+      "closed": "월요일(공휴일이면 다음 평일)",
+      "closed_weekday": 0,
+      "fee": "1,000원, 한복 무료",
+      "indoor": false,
+      "source": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do , https://royal.khs.go.kr/ROYAL/contents/R703000000.do",
+      "basis": "국가유산청 궁능유적본부 공식 (문의 02-771-9951)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "국립고궁박물관",
+      "kind": "박물관",
+      "key": [
+        "고궁박물관"
+      ],
+      "region": "서울",
+      "station": "경복궁역(3호선)",
+      "hours": "일~금 09:30~17:30, 토·마지막 수요일 21:00까지",
+      "closed": "1/1, 설·추석, 매월 마지막 월요일",
+      "closed_weekday": null,
+      "fee": "무료",
+      "indoor": true,
+      "source": "https://www.gogung.go.kr/gogung/main/contents.do?menuNo=800011",
+      "basis": "박물관 공식 (문의 02-3701-7500)",
+      "checked": "2026-12-24",
+      "closed_last_monday": true
+    },
+    {
+      "name": "국립중앙박물관",
+      "kind": "박물관",
+      "key": [
+        "중앙박물관"
+      ],
+      "region": "서울",
+      "station": "이촌역(4호선)",
+      "hours": "09:30~17:30, 수·토는 21:00까지(입장 마감 30분 전)",
+      "closed": "1/1, 설·추석 (3·6·9·12월 첫째 월요일은 주요 전시실 휴실)",
+      "closed_weekday": null,
+      "fee": "상설전 무료(특별전은 따로)",
+      "indoor": true,
+      "source": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do",
+      "basis": "박물관 공식 (문의 02-2077-9000)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "생과방",
+      "kind": "행사",
+      "key": [
+        "생과방"
+      ],
+      "region": "서울",
+      "station": "경복궁역(3호선)",
+      "hours": "2026년은 4/8~5/27, 9/2~10/26. 추첨 예매제",
+      "closed": "행사 기간에도 화요일",
+      "closed_weekday": null,
+      "fee": "15,000원(2026년 기준, 경복궁 입장료 별도)",
+      "indoor": true,
+      "source": "https://kh.or.kr/",
+      "basis": "국가유산청·국가유산진흥원 공식 (문의 1522-2295)",
+      "checked": "2026-12-24",
+      "food": "궁중 다과",
+      "inside": "경복궁",
+      "status": "올해는 끝, 2027년 일정 미정"
+    },
+    {
+      "name": "국립민속박물관",
+      "kind": "박물관",
+      "key": [
+        "민속박물관"
+      ],
+      "region": "서울",
+      "station": "안국역(3호선) 쪽, 경복궁 옆",
+      "hours": "11~2월 09:00~17:00(입장 마감 1시간 전)",
+      "closed": "1/1, 설·추석",
+      "closed_weekday": null,
+      "fee": "무료",
+      "indoor": true,
+      "source": "https://www.nfm.go.kr/home/subIndex/1239.do",
+      "basis": "박물관 공식 (문의 02-3704-3114)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "인사도시유적전시관",
+      "kind": "박물관",
+      "key": [
+        "인사도시",
+        "유적전시관"
+      ],
+      "region": "서울",
+      "station": "종각역(1호선) 3번 출구",
+      "hours": "화~일 09:00~18:00(입장 마감 17:30)",
+      "closed": "월요일(공휴일 제외), 1/1",
+      "closed_weekday": 0,
+      "fee": "무료",
+      "indoor": true,
+      "source": "https://mediahub.seoul.go.kr/archives/2018915",
+      "basis": "서울시 공식 기사",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "국립현대미술관 서울관",
+      "kind": "미술관",
+      "key": [
+        "서울관",
+        "현대미술관"
+      ],
+      "region": "서울",
+      "station": "안국역(3호선)",
+      "hours": "10:00~18:00, 수·토는 21:00까지",
+      "closed": "1/1, 설·추석",
+      "closed_weekday": null,
+      "fee": "전시마다 다름(통합 10,000원), 수·토 18~21시와 마지막 수요일 무료",
+      "indoor": true,
+      "source": "https://www.mmca.go.kr/visitingInfo/seoulInfo.do",
+      "basis": "미술관 공식 (문의 02-3701-9500)",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "국립현대미술관 덕수궁관",
+      "kind": "미술관",
+      "key": [
+        "덕수궁관"
+      ],
+      "region": "서울",
+      "station": "시청역(1·2호선)",
+      "hours": "10:00~18:00, 수·토는 21:00까지(덕수궁 정문 입장은 20:00 마감)",
+      "closed": "월요일, 1/1",
+      "closed_weekday": 0,
+      "fee": "전시마다 다름(덕수궁 입장료 별도), 수·토 18~21시와 마지막 수요일 무료",
+      "indoor": true,
+      "source": "https://www.mmca.go.kr/visitingInfo/deoksugungInfo.do",
+      "basis": "미술관 공식 (문의 02-2022-0600)",
+      "checked": "2026-12-24",
+      "inside": "덕수궁"
+    }
+  ]
+}
