@@ -1,6 +1,6 @@
 """데모 화면. python app.py → http://localhost:8765  (추가 설치 없음)"""
 import html
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -36,18 +36,30 @@ iframe{{width:100%;height:480px;border:1px solid #ddd;border-radius:10px}}</styl
     return body + '<p><a href="/output/graph_before.html">전체 그래프: 전</a> · <a href="/output/graph_after.html">후</a></p>'
 
 
+def respond(path, query):
+    if path in ("/output/graph_before.html", "/output/graph_after.html"):
+        return (OUT / path.rsplit("/", 1)[1]).read_text(encoding="utf-8")
+    p = {k: v[0] for k, v in parse_qs(query).items()}
+    try:
+        day = date.fromisoformat(p.get("day", "")).isoformat()
+    except ValueError:
+        day = datetime.now(timezone(timedelta(hours=9))).date().isoformat()  # 서버가 어디 있어도 한국 날짜
+    return render(p.get("q", "")[:200], day, "before" if p.get("graph") == "before" else "after")
+
+
+def app(environ, start_response):
+    """배포(Vercel)용 입구. 키 파일(.env)이 없으면 규칙으로만 답한다."""
+    path = environ.get("PATH_INFO", "/")
+    query = environ.get("QUERY_STRING", "")
+    body = respond(path, query).encode("utf-8")
+    start_response("200 OK", [("Content-Type", "text/html; charset=utf-8"), ("Content-Length", str(len(body)))])
+    return [body]
+
+
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlparse(self.path)
-        if url.path in ("/output/graph_before.html", "/output/graph_after.html"):
-            text = (OUT / url.path.rsplit("/", 1)[1]).read_text(encoding="utf-8")
-        else:
-            p = {k: v[0] for k, v in parse_qs(url.query).items()}
-            try:
-                day = date.fromisoformat(p.get("day", "")).isoformat()
-            except ValueError:
-                day = date.today().isoformat()
-            text = render(p.get("q", "")[:200], day, "before" if p.get("graph") == "before" else "after")
+        text = respond(url.path, url.query)
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.end_headers()
